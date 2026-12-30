@@ -89,7 +89,7 @@ public class Graph {
      */
     public Optional<Integer> getWeight(String src, String dst) {
         if (!weightsList.containsKey(src)) {
-            return Optional.empty(); // src has no edges, so there is no edge to dst
+            return Optional.empty();
         }
         if (!weightsList.get(src).containsKey(dst)) {
             return Optional.empty();
