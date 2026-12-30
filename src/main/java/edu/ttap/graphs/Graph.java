@@ -52,7 +52,7 @@ public class Graph {
                                               // adds dest as a destination node to the list.
             adjacencyList.get(dest).add(src); // a connection goes 2 ways.
 
-            // same shit, different toilet for weights
+            // Do the same for the weights
             if (!weightsList.containsKey(src)) {
                 weightsList.put(src, new HashMap<>());
             }
@@ -177,7 +177,7 @@ public class Graph {
         Set<String> visitedVertices = new HashSet<>();
         Map<String, Edge> vertexEdgeMap = new HashMap<>();
 
-        // if our graph doesnt contain start, eat shit.
+        // If the graph does not contain start, return an empty list
         if (!this.contains(start)) {
             return visitedEdges;
         }
@@ -201,7 +201,7 @@ public class Graph {
                     if (minEdge == null 
                         || (weightsList.get(currentEdge.src()).get(currentEdge.dest())) 
                         < (weightsList.get(minEdge.src()).get(minEdge.dest()))) {
-                        minEdge = currentEdge; // das the one we want type shit.
+                        minEdge = currentEdge; // This is the cheapest edge so far
                         minVertex = vertex;
                     }
                 }
